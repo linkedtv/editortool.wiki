@@ -1,8 +1,10 @@
-Notes on using the Editor Tool (relevant to version 2 as of summer 2015)
+##Notes on using the Editor Tool (relevant to version 2 as of summer 2015)
 ------------------------------------------------------------------------
 
-# Entity Properties
-## label, the display name, obligatory
-## thumb, the thumbnail image URL
-## alt label, an alternative name for the entity
-## comment, the short description of the entity
+### Entity Properties
+
++label, the display name, obligatory
++thumb, the thumbnail image URL
++alt label, an alternative name for the entity
++comment, the short description of the entity
++locatedIn, for a place the geographical entity the place is located inside
