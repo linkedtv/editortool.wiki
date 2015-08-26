@@ -8,3 +8,4 @@
 + alt label, an alternative name for the entity
 + comment, the short description of the entity
 + locatedIn, for a place the geographical entity the place is located inside
++ type, one of a set of supported labels in a controlled vocabulary for which a summarization can be defined
